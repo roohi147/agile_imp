@@ -1,0 +1,10 @@
+The application must be developed in three versions (v1, v2, v3).
+Each version must be:Developed in VS CodePushed to GitHub (separate commits/branches)Built using 
+Jenkins pipelineContainerized using Docker (tagged v1, v2, v3)Pushed to DockerHubDeployed 
+in Kubernetes as 3 separate deployments/servicesAccessible vialocalhost (different ports)
+Give me step by step detailed procedure from start to end with proper code and with order 
+to do like app code then pushing to git then jenkins then docker kubernetes like this and 
+app file should be updated with 3 features and only one local host should be there and in 
+jenkins only 1 pipeline script with all 3 feature and 1 deployment.yaml and 
+other thing is I am using docker desktop so the kubernetes is inbuilt in that 
+so guide me according to that to complete this project
